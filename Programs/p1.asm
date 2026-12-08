@@ -1,0 +1,10 @@
+; Program 1: a + b and a - b
+DATA 128: 16, 73
+LD R1, 128
+LD R2, 129
+MOV R3, R1
+ADD R3, R2
+ST R3, 200
+SUB R1, R2
+ST R1, 201
+HLT

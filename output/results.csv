@@ -1,0 +1,6 @@
+Program,Instructions,Cycles,CPI,MemoryAccesses
+Program 1,8,16,2.00,4
+Program 2,43,53,1.23,1
+Program 2 optimized,32,42,1.31,1
+Program 3,52,80,1.54,9
+XOR demo,7,9,1.29,1

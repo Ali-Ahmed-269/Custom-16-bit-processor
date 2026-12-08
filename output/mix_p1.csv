@@ -1,0 +1,7 @@
+Instruction,Count
+ADD,1
+HLT,1
+LD,2
+MOV,1
+ST,2
+SUB,1

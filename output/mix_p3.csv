@@ -1,0 +1,13 @@
+Instruction,Count
+ADD,7
+CMP,7
+HLT,1
+JMP,2
+JN,7
+JNZ,7
+LD,1
+LDI,3
+LDX,7
+MOV,2
+ST,1
+SUB,7

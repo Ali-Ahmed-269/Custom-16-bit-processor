@@ -1,0 +1,7 @@
+Instruction,Count
+ADD,10
+DEC,9
+HLT,1
+JNZ,9
+LDI,2
+ST,1

@@ -1,0 +1,5 @@
+Instruction,Count
+HLT,1
+LDI,3
+ST,1
+XOR,2
